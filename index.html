@@ -1,82 +1,162 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio Profissional</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, Helvetica, sans-serif;
-        }
-        body {
-            background: #ffffff;
-            color: #222;
-        }
-        header {
-            width: 100%;
-            padding: 20px;
-            background: #111;
-            color: #fff;
-            text-align: center;
-        }
-        nav a {
-            margin: 0 15px;
-            text-decoration: none;
-            color: #fff;
-            font-weight: bold;
-        }
-        .hero {
-            width: 100%;
-            padding: 80px 20px;
-            text-align: center;
-            background: #f4f4f4;
-        }
-        .hero h1 {
-            font-size: 42px;
-            margin-bottom: 10px;
-        }
-        .hero p {
-            font-size: 20px;
-        }
-        .section {
-            padding: 50px 20px;
-            max-width: 1100px;
-            margin: auto;
-        }
-        h2 {
-            margin-bottom: 20px;
-            font-size: 32px;
-        }
-        .projects {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 20px;
-        }
-        .card {
-            padding: 20px;
-            background: #fff;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        }
-        .card h3 {
-            margin-bottom: 10px;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background: #111;
-            color: #fff;
-            margin-top: 40px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ezivaldo | Portfólio Profissional</title>
+
+<style>
+:root{
+    --cor-principal:#111827;
+    --cor-secundaria:#3B82F6;
+    --cinza:#F3F4F6;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#1f2937;
+    scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+    background:var(--cor-principal);
+    padding:20px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+header h1{
+    color:#fff;
+    margin-bottom:10px;
+}
+
+nav{
+    text-align:center;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--cor-secundaria);
+}
+
+/* HERO */
+.hero{
+    padding:100px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#1e3a8a,#3b82f6);
+    color:#fff;
+}
+
+.hero h2{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero a{
+    background:#fff;
+    color:#1e3a8a;
+    padding:14px 28px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero a:hover{
+    background:#dbeafe;
+}
+
+/* SEÇÕES */
+.section{
+    padding:70px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.section h3{
+    font-size:32px;
+    margin-bottom:20px;
+    color:var(--cor-principal);
+}
+
+.section p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+/* PROJETOS */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h4{
+    margin-bottom:10px;
+    color:var(--cor-secundaria);
+}
+
+/* SOCIAL */
+.social{
+    margin-top:20px;
+}
+
+.social a{
+    display:inline-block;
+    margin-right:15px;
+    text-decoration:none;
+    font-weight:bold;
+    color:#3b82f6;
+}
+
+/* FOOTER */
+footer{
+    background:var(--cor-principal);
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    margin-top:60px;
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    <h1>Meu Portfólio</h1>
+    <h1>Ezivaldo</h1>
     <nav>
         <a href="#sobre">Sobre</a>
         <a href="#projetos">Projetos</a>
@@ -85,42 +165,55 @@
 </header>
 
 <section class="hero">
-    <h1>Olá, eu sou o Ezivaldo</h1>
-    <p>Desenvolvedor Web • Criador de Sistemas • Programador</p>
+    <h2>Olá, eu sou Ezivaldo 👋</h2>
+    <p>Desenvolvedor Web • Criador de Sistemas • Entusiasta em Tecnologia</p>
+    <a href="https://www.tiktok.com/@ezivaldodevcode" target="_blank">Seguir no TikTok</a>
 </section>
 
 <section class="section" id="sobre">
-    <h2>Sobre Mim</h2>
-    <p>Sou um desenvolvedor apaixonado pela criação de sistemas profissionais, websites modernos e aplicações práticas para empresas e negócios.</p>
+    <h3>Sobre Mim</h3>
+    <p>
+        Sou desenvolvedor focado na criação de sistemas profissionais,
+        websites modernos e soluções tecnológicas práticas para empresas,
+        escolas e negócios locais.
+    </p>
+
+    <div class="social">
+        👉 <a href="https://www.tiktok.com/@ezivaldodevcode" target="_blank">
+        TikTok: @ezivaldodevcode
+        </a>
+    </div>
 </section>
 
 <section class="section" id="projetos">
-    <h2>Meus Projetos</h2>
+    <h3>Projetos em Destaque</h3>
+
     <div class="projects">
         <div class="card">
-            <h3>Ezinet Vendas Pro</h3>
-            <p>Sistema completo de vendas com gráficos, exportação e login.</p>
+            <h4>Ezinet Vendas Pro</h4>
+            <p>Sistema avançado de vendas com relatórios, gráficos, login e exportação para Excel.</p>
         </div>
+
         <div class="card">
-            <h3>Ezinet Brain IA</h3>
-            <p>Inteligência artificial avançada para navegação.</p>
+            <h4>Ezinet Brain IA</h4>
+            <p>Inteligência artificial para responder perguntas e auxiliar tarefas.</p>
         </div>
+
         <div class="card">
-            <h3>Gestão Escolar Pro</h3>
-            <p>Sistema completo de notas, alunos, cursos e controle de propinas.</p>
+            <h4>Gestão Escolar Pro</h4>
+            <p>Plataforma completa para escolas com alunos, notas e pagamentos.</p>
         </div>
     </div>
 </section>
 
 <section class="section" id="contacto">
-    <h2>Contacto</h2>
-    <p>Email: ezivaldop73@gmail.com</p>
-    <p>Telefone: +244 945 81 79 16</p>
-    <p>Whastapp: +244 945 81 79 16</p>
+    <h3>Contacto</h3>
+    <p>Email: <strong>ezivaldop73@gmail.com</strong></p>
+    <p>WhatsApp: <strong>+244 945 81 79 16</strong></p>
 </section>
 
 <footer>
-    © 2025 — Ezivaldo • Portfólio Profissional
+    © 2025 — Ezivaldo | Portfólio Profissional
 </footer>
 
 </body>
